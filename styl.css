@@ -1,0 +1,243 @@
+/* RESET UTAMA & FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0b0205; /* Warna dasar hitam gelap */
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* NAVBAR STYLING */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: transparent;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #991b1b; /* Warna merah gelap di huruf terakhir logo */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Tombol Khusus di Navbar */
+.btn-contact {
+    background-color: #e11d48; /* Warna merah pinkish */
+    padding: 8px 20px;
+    border-radius: 6px;
+}
+
+.btn-services {
+    background-color: #facc15; /* Warna kuning */
+    color: #000000 !important;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 600 !important;
+}
+
+
+/* HERO SECTION STYLING */
+.hero {
+    position: relative;
+    min-height: calc(100vh - 84px);
+    padding: 40px 8% 120px 8%;
+    /* Efek Gradasi Background Merah di bagian bawah */
+    background: radial-gradient(circle at 50% 120%, #99001e 0%, #0b0205 70%);
+    /* Membuat potongan miring di bagian bawah ala gambar */
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+}
+
+/* UFO Posisi */
+.ufo-container {
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.img-ufo {
+    width: 110px;
+    height: auto;
+}
+
+/* Grid Konten Hero */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 40px;
+}
+
+/* Call To Action (CTA) */
+.cta-group {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn-start {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    gap: 10px;
+    transition: transform 0.2s;
+}
+
+.btn-start:hover {
+    transform: translateY(-2px);
+}
+
+.icon-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 16px;
+    padding-bottom: 3px;
+}
+
+.phone-number {
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* Bagian Roket */
+.hero-image {
+    flex-shrink: 0;
+    margin-right: 40px;
+}
+
+.img-rocket {
+    width: 180px;
+    height: auto;
+    /* Efek animasi naik turun halus (opsional agar menarik) */
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* RESPONSIVE DESIGN (Untuk HP / Tablet) */
+@media (max-width: 968px) {
+    .navbar {
+        padding: 20px 5%;
+    }
+    
+    .nav-links {
+        display: none; /* Menyembunyikan menu di mobile (bisa diganti hamburger menu nanti) */
+    }
+
+    .hero {
+        padding: 40px 5% 100px 5%;
+        text-align: center;
+    }
+
+    .ufo-container {
+        padding-left: 0;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .cta-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-image {
+        margin-right: 0;
+    }
+    .sosmed {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.sosmed div {
+    width: 180px;
+    .sosmed {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.sosmed div {
+    width: 180px;
+}
+.service-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    transition: 0.6s;
+}
+}}
